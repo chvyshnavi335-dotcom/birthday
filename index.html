@@ -4,15 +4,26 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Happy Birthday 🎂</title>
 <style>
-body{margin:0;font-family:Arial;text-align:center;background:#ffdde1}
+body{margin:0;font-family:Arial;text-align:center;background:#ffdde1;overflow-x:hidden}
 h1{font-size:48px;color:#ff2e63;margin-top:40px}
 .cake{font-size:100px}
-button{padding:15px 30px;font-size:20px;background:#ff2e63;color:white;border:none;border-radius:30px;margin:10px}
+button{padding:15px 30px;font-size:20px;background:#ff2e63;color:white;border:none;border-radius:30px;margin:10px;position:relative;z-index:10}
 #player{display:none;margin-top:10px}
-#msg{display:none;font-size:24px;color:#d63384}
+#msg{display:none;font-size:24px;color:#d63384;position:relative;z-index:10}
+.balloon{position:fixed;bottom:-100px;font-size:50px;animation:floatUp 6s linear infinite;z-index:1;opacity:0.9}
+@keyframes floatUp{0%{transform:translateY(0) rotate(0deg)}100%{transform:translateY(-110vh) rotate(20deg)}}
+.b1{left:5%;animation-delay:0s}.b2{left:20%;animation-delay:1s;font-size:65px}
+.b3{left:40%;animation-delay:2s}.b4{left:60%;animation-delay:0.5s;font-size:70px}
+.b5{left:80%;animation-delay:1.5s}.b6{left:90%;animation-delay:2.5s;font-size:60px}
 </style>
 </head>
 <body>
+<div class="balloon b1">🎈</div>
+<div class="balloon b2">🎈</div>
+<div class="balloon b3">🎈</div>
+<div class="balloon b4">🎈</div>
+<div class="balloon b5">🎈</div>
+<div class="balloon b6">🎈</div>
 <h1>Happy Birthday! 🎉</h1>
 <div class="cake">🎂</div>
 <p>Wishing you a day filled with love, laughter & lots of cake!</p>
